@@ -21,6 +21,8 @@ author_profile: true
 * **ACTSC 372** – Investment Science and Corporate Finance (Fall 2022)
   
 * **ACTSC 431** – Casualty and Health Insurance Mathematics 2 (Spring 2024)
+
+* **ACTSC 432** – Credibility and Risk Theory (Spring 2026)
   
 * **ACTSC 454/854** – Longevity and Mortality Using Predictive Analytics (Winter 2024)
   
